@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #1f2937; background: #f3f4f6; line-height: 1.5; }
+header { background: #111827; color: #fff; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+nav a { color: #e5e7eb; }
+.penanda { color: #fff; padding: 12px 24px; font-size: 20px; }
+.server-1 .penanda { background: #1d4ed8; }
+.server-2 .penanda { background: #b45309; }
+main { max-width: 860px; margin: 24px auto; padding: 24px; background: #fff; border-radius: 8px; }
+h1 { margin-top: 0; font-size: 26px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #d1d5db; vertical-align: top; }
+label { display: block; margin: 12px 0 4px; }
+input, textarea { width: 100%; padding: 10px; font: inherit; border: 1px solid #9ca3af; border-radius: 6px; }
+button { margin-top: 14px; padding: 10px 20px; font: inherit; color: #fff; background: #111827; border: 0; border-radius: 6px; cursor: pointer; }
+.salah { color: #b91c1c; }
